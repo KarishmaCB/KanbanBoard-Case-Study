@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, sans-serif;
+  background-color: white;
+  color: #1f2937;
+}
+
+.dark html,
+.dark body {
+  background-color: #1f2937;
+  color: #e5e7eb;
+}
+
+.dark .app-bg {
+  background: linear-gradient(to right, #1f2937 0%, #111827 100%);
+}

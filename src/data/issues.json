@@ -1,0 +1,202 @@
+[
+  {
+    "id": "1",
+    "title": "[High] Implement user authentication",
+    "status": "Backlog",
+    "priority": "high",
+    "severity": 5,
+    "createdAt": "2025-07-01T08:00:00Z",
+    "assignee": "alice",
+    "tags": ["auth", "security"]
+  },
+  {
+    "id": "2",
+    "title": "[Medium] Optimize image loading",
+    "status": "Backlog",
+    "priority": "medium",
+    "severity": 3,
+    "createdAt": "2025-07-02T09:15:00Z",
+    "assignee": "bob",
+    "tags": ["performance", "ui"]
+  },
+  {
+    "id": "3",
+    "title": "[Low] Update terms and conditions",
+    "status": "Backlog",
+    "priority": "low",
+    "severity": 1,
+    "createdAt": "2025-07-03T10:30:00Z",
+    "assignee": "carol",
+    "tags": ["legal"]
+  },
+  {
+    "id": "4",
+    "title": "[High] Fix payment gateway errors",
+    "status": "In Progress",
+    "priority": "high",
+    "severity": 4,
+    "createdAt": "2025-07-04T11:45:00Z",
+    "assignee": "dave",
+    "tags": ["payment", "bug"]
+  },
+  {
+    "id": "5",
+    "title": "[Medium] Refactor user profile component",
+    "status": "In Progress",
+    "priority": "medium",
+    "severity": 3,
+    "createdAt": "2025-07-05T12:00:00Z",
+    "assignee": "eve",
+    "tags": ["frontend", "refactor"]
+  },
+  {
+    "id": "6",
+    "title": "[Low] Add beta feature flags",
+    "status": "In Progress",
+    "priority": "low",
+    "severity": 2,
+    "createdAt": "2025-07-06T13:10:00Z",
+    "assignee": "alice",
+    "tags": ["feature"]
+  },
+  {
+    "id": "7",
+    "title": "[High] Resolve security vulnerability",
+    "status": "Done",
+    "priority": "high",
+    "severity": 5,
+    "createdAt": "2025-07-07T14:20:00Z",
+    "assignee": "bob",
+    "tags": ["security", "critical"]
+  },
+  {
+    "id": "8",
+    "title": "[Medium] Enhance dashboard charts",
+    "status": "Done",
+    "priority": "medium",
+    "severity": 3,
+    "createdAt": "2025-07-08T15:30:00Z",
+    "assignee": "carol",
+    "tags": ["dashboard", "visualization"]
+  },
+  {
+    "id": "9",
+    "title": "[Low] Clean up CSS classes",
+    "status": "Done",
+    "priority": "low",
+    "severity": 1,
+    "createdAt": "2025-07-09T16:40:00Z",
+    "assignee": "dave",
+    "tags": ["ui", "cleanup"]
+  },
+  {
+    "id": "10",
+    "title": "[High] Migrate database to Postgres",
+    "status": "Backlog",
+    "priority": "high",
+    "severity": 4,
+    "createdAt": "2025-07-10T17:50:00Z",
+    "assignee": "eve",
+    "tags": ["database", "migration"]
+  },
+  {
+    "id": "11",
+    "title": "[Medium] Improve API response times",
+    "status": "Backlog",
+    "priority": "medium",
+    "severity": 3,
+    "createdAt": "2025-07-11T18:00:00Z",
+    "assignee": "alice",
+    "tags": ["api", "performance"]
+  },
+  {
+    "id": "12",
+    "title": "[Low] Update README documentation",
+    "status": "Backlog",
+    "priority": "low",
+    "severity": 1,
+    "createdAt": "2025-07-12T19:10:00Z",
+    "assignee": "bob",
+    "tags": ["docs"]
+  },
+  {
+    "id": "13",
+    "title": "[High] Implement real-time notifications",
+    "status": "In Progress",
+    "priority": "high",
+    "severity": 5,
+    "createdAt": "2025-07-13T08:20:00Z",
+    "assignee": "carol",
+    "tags": ["notifications", "feature"]
+  },
+  {
+    "id": "14",
+    "title": "[Medium] Add pagination to issues",
+    "status": "In Progress",
+    "priority": "medium",
+    "severity": 3,
+    "createdAt": "2025-07-14T09:30:00Z",
+    "assignee": "dave",
+    "tags": ["pagination", "backend"]
+  },
+  {
+    "id": "15",
+    "title": "[Low] Standardize date formats",
+    "status": "In Progress",
+    "priority": "low",
+    "severity": 2,
+    "createdAt": "2025-07-15T10:40:00Z",
+    "assignee": "eve",
+    "tags": ["formatting"]
+  },
+  {
+    "id": "16",
+    "title": "[High] Automate deployment pipeline",
+    "status": "Done",
+    "priority": "high",
+    "severity": 4,
+    "createdAt": "2025-07-16T11:50:00Z",
+    "assignee": "alice",
+    "tags": ["devops", "ci/cd"]
+  },
+  {
+    "id": "17",
+    "title": "[Medium] Conduct UX user testing",
+    "status": "Done",
+    "priority": "medium",
+    "severity": 2,
+    "createdAt": "2025-07-17T13:00:00Z",
+    "assignee": "bob",
+    "tags": ["ux", "research"]
+  },
+  {
+    "id": "18",
+    "title": "[Low] Organize codebase folders",
+    "status": "Done",
+    "priority": "low",
+    "severity": 1,
+    "createdAt": "2025-07-18T14:10:00Z",
+    "assignee": "carol",
+    "tags": ["cleanup"]
+  },
+  {
+    "id": "19",
+    "title": "[High] Integrate single sign-on",
+    "status": "Backlog",
+    "priority": "high",
+    "severity": 5,
+    "createdAt": "2025-07-19T15:20:00Z",
+    "assignee": "dave",
+    "tags": ["auth", "sso"]
+  },
+  {
+    "id": "20",
+    "title": "[Medium] Optimize database indexes",
+    "status": "Backlog",
+    "priority": "medium",
+    "severity": 4,
+    "createdAt": "2025-07-20T16:30:00Z",
+    "assignee": "eve",
+    "tags": ["database", "optimization"]
+  }
+]
